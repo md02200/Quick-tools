@@ -1,0 +1,1488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://quicktools.example/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/age-calculator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/age-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/age-calculator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/age-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/age-calculator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/age-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/age-calculator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/age-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/age-calculator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/age-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/age-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/binary-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/binary-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/binary-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/binary-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/binary-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/binary-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/binary-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/binary-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/binary-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/binary-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/binary-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/case-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/case-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/case-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/case-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/case-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/case-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/case-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/case-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/case-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/case-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/case-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/color-picker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/color-picker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/color-picker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/color-picker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/color-picker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/color-picker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/color-picker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/color-picker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/color-picker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/color-picker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/color-picker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/diff-checker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/diff-checker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/diff-checker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/diff-checker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/diff-checker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/diff-checker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/diff-checker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/diff-checker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/diff-checker.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/diff-checker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/diff-checker.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/glassmorphism-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/glassmorphism-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/glassmorphism-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/glassmorphism-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/glassmorphism-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/glassmorphism-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/glassmorphism-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/hash-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/hash-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/hash-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/hash-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/hash-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/hash-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/hash-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/hash-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/hash-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/hash-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/hash-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/image-compressor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-compressor.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/image-compressor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-compressor.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/image-compressor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-compressor.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/image-compressor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-compressor.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/image-compressor.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-compressor.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/image-to-pdf.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-to-pdf.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/image-to-pdf.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-to-pdf.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/image-to-pdf.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-to-pdf.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/image-to-pdf.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-to-pdf.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/image-to-pdf.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-to-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-to-pdf.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/json-formatter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-formatter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/json-formatter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-formatter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/json-formatter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-formatter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/json-formatter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-formatter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/json-formatter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-formatter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-formatter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/json-to-csv.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-to-csv.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/json-to-csv.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-to-csv.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/json-to-csv.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-to-csv.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/json-to-csv.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-to-csv.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/json-to-csv.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-to-csv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-to-csv.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/lorem-ipsum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/lorem-ipsum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/lorem-ipsum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/lorem-ipsum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/lorem-ipsum.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/lorem-ipsum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/lorem-ipsum.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/password-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/password-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/password-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/password-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/password-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/password-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/password-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/password-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/password-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/password-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/password-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/pdf-merge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-merge.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/pdf-merge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-merge.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/pdf-merge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-merge.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/pdf-merge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-merge.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/pdf-merge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-merge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-merge.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/pdf-split.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-split.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/pdf-split.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-split.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/pdf-split.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-split.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/pdf-split.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-split.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/pdf-split.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-split.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/pdf-to-word.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-to-word.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/pdf-to-word.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-to-word.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/pdf-to-word.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-to-word.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/pdf-to-word.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-to-word.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/pdf-to-word.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-to-word.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-to-word.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/qr-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/qr-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/qr-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/qr-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/qr-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/qr-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/qr-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/qr-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/qr-generator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/qr-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/qr-generator.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/slugify.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/slugify.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/slugify.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/slugify.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/slugify.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/slugify.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/slugify.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/slugify.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/slugify.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/slugify.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/slugify.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/svg-to-png.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/svg-to-png.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/svg-to-png.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/svg-to-png.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/svg-to-png.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/svg-to-png.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/svg-to-png.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/svg-to-png.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/svg-to-png.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/svg-to-png.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/svg-to-png.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/timestamp-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/timestamp-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/timestamp-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/timestamp-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/timestamp-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/timestamp-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/timestamp-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/timestamp-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/timestamp-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/timestamp-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/timestamp-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/unit-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/unit-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/unit-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/unit-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/unit-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/unit-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/unit-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/unit-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/unit-converter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/unit-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/unit-converter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/url-encoder.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/url-encoder.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/url-encoder.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/url-encoder.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/url-encoder.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/url-encoder.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/url-encoder.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/url-encoder.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/url-encoder.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/url-encoder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/url-encoder.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/tools/word-counter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/word-counter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/tools/word-counter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/word-counter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/tools/word-counter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/word-counter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/tools/word-counter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/word-counter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/tools/word-counter.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/word-counter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/word-counter.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/privacy.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/terms.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/terms.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/terms.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/terms.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/terms.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/contact.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/de/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/contact.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/fr/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/contact.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/es/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/contact.html"/>
+  </url>
+  <url>
+    <loc>https://quicktools.example/ar/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quicktools.example/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quicktools.example/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quicktools.example/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quicktools.example/contact.html"/>
+  </url>
+</urlset>

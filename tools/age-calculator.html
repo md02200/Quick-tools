@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Age Calculator — Exact Age in Years, Months and Days</title>
+  <link rel="canonical" href="https://quicktools.example/tools/age-calculator.html">
+  <meta name="description" content="Free age calculator. Enter a date of birth and get exact age in years, months and days.">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/tools/age-calculator.html">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/age-calculator.html">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/age-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/age-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/age-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/age-calculator.html">
+  <link rel="stylesheet" href="../css/style.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="age-calculator.html" lang="en" selected>English</option>
+          <option value="../de/tools/age-calculator.html" lang="de">Deutsch</option>
+          <option value="../fr/tools/age-calculator.html" lang="fr">Français</option>
+          <option value="../es/tools/age-calculator.html" lang="es">Español</option>
+          <option value="../ar/tools/age-calculator.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout" data-tool="age">
+    <section class="panel">
+      <h1>Age Calculator</h1>
+      <p class="lede">Calculate precise age from a birth date.</p>
+      <label for="dob">Date of birth</label>
+      <input id="dob" type="date" style="width:100%;min-height:44px;margin:8px 0 14px;padding:10px;border:1px solid var(--border);border-radius:12px;">
+      <button class="btn btn-primary" id="run" type="button">Calculate</button>
+      <textarea id="out" readonly style="margin-top:14px;"></textarea>
+    </section>
+    <aside class="panel"><p>Useful for forms, HR records and birthday planning.</p></aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../js/tools-catalog.js"></script>
+  <script src="../js/pipeline.js" defer></script>
+  <script src="../js/clipboard.js" defer></script>
+  <script src="../js/command-palette.js" defer></script>
+  <script src="../js/platform.js" defer></script>
+  <script src="../js/ads.js" defer></script>
+  <script src="../js/tool-boot.js" defer></script>
+
+  <script src="../js/tool-stub.js" defer></script>
+</body>
+</html>

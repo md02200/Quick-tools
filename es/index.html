@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickTools — Herramientas PDF, texto e imagen gratis</title>
+  <meta name="description" content="Herramientas gratis en el navegador: unir PDF, JSON a CSV, SVG a PNG, contador de palabras. Sin cuenta y sin subir archivos a un servidor.">
+  <link rel="canonical" href="https://quicktools.example/es/">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/">
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <span class="logo-mark">Q</span>
+        <span class="logo-text">QuickTools</span>
+      </div>
+      <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" data-nav>
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="tools/pdf-merge.html">PDF</a>
+        <a href="privacy.html">Privacidad</a>
+        <a href="contact.html">Help me grow</a>
+      </nav>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../index.html" lang="en">English</option>
+          <option value="../de/index.html" lang="de">Deutsch</option>
+          <option value="../fr/index.html" lang="fr">Français</option>
+          <option value="index.html" lang="es" selected>Español</option>
+          <option value="../ar/index.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Modo oscuro">◐</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container">
+      <h1>Herramientas gratis que se quedan en tu navegador.</h1>
+      <p>Une PDF, convierte JSON a CSV, exporta SVG y cuenta palabras — sin enviar archivos a un servidor.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tools/pdf-merge.html">Unir PDF</a>
+        <a class="btn btn-ghost" href="#categories">Ver herramientas</a>
+        <button class="btn btn-ghost" type="button" data-palette-open>Buscar (Ctrl+Q)</button>
+      </div>
+    </section>
+    <section class="container search-wrap">
+      <label for="tool-search">Buscar herramientas</label>
+      <input id="tool-search" type="search" placeholder="Buscar por nombre..." autocomplete="off">
+    </section>
+    <section id="favorites-wrap" class="container" hidden>
+      <h2 class="section-title">Mis favoritos</h2>
+      <div id="favorites-grid" class="grid"></div>
+    </section>
+    <section id="search-empty" class="search-empty" hidden role="status" aria-live="polite">
+      <p class="search-empty-title">Ningún nombre de herramienta coincide con “<span data-search-empty-q></span>”.</p>
+      <p class="search-empty-hint">Prueba un nombre mas corto, como PDF o Contador de palabras.</p>
+    </section>
+    <section id="tools" class="container grid">
+      <a class="card" href="tools/pdf-merge.html" data-id="pdf-merge" data-name="Unir PDF" data-tags="pdf join combine">
+        <button class="icon-btn" type="button" data-fav="pdf-merge" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">PDF</span>
+        <h2>Unir PDF</h2>
+        <p>Combina varios PDF en el navegador.</p>
+      </a>
+      <a class="card" href="tools/pdf-split.html" data-id="pdf-split" data-name="Dividir PDF" data-tags="pdf extract pages">
+        <button class="icon-btn" type="button" data-fav="pdf-split" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">PDF</span>
+        <h2>Dividir PDF</h2>
+        <p>Extrae un rango de paginas de un PDF en local.</p>
+      </a>
+      <a class="card" href="tools/pdf-to-word.html" data-id="pdf-to-word" data-name="PDF a Word" data-tags="pdf docx extract">
+        <button class="icon-btn" type="button" data-fav="pdf-to-word" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">PDF</span>
+        <h2>PDF a Word</h2>
+        <p>Extrae texto de un PDF a un documento editable.</p>
+      </a>
+      <a class="card" href="tools/image-to-pdf.html" data-id="image-to-pdf" data-name="Imagen a PDF" data-tags="jpg png pdf">
+        <button class="icon-btn" type="button" data-fav="image-to-pdf" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">PDF</span>
+        <h2>Imagen a PDF</h2>
+        <p>Combina imagenes en un PDF sin servidor.</p>
+      </a>
+      <a class="card" href="tools/svg-to-png.html" data-id="svg-to-png" data-name="SVG a PNG / WebP" data-tags="svg png webp canvas vector">
+        <button class="icon-btn" type="button" data-fav="svg-to-png" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Imagenes</span>
+        <h2>SVG a PNG / WebP</h2>
+        <p>Renderiza el vector con Canvas y descarga PNG o WebP.</p>
+      </a>
+      <a class="card" href="tools/json-to-csv.html" data-id="json-to-csv" data-name="JSON a CSV / Excel" data-tags="json csv excel spreadsheet">
+        <button class="icon-btn" type="button" data-fav="json-to-csv" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Dev</span>
+        <h2>JSON a CSV / Excel</h2>
+        <p>Aplana JSON y descarga una tabla al instante.</p>
+      </a>
+      <a class="card" href="tools/glassmorphism-generator.html" data-id="glassmorphism-generator" data-name="Generador glassmorphism" data-tags="css glass blur opacity design">
+        <button class="icon-btn" type="button" data-fav="glassmorphism-generator" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Diseno</span>
+        <h2>Generador glassmorphism</h2>
+        <p>Ajusta desenfoque y copia el CSS.</p>
+      </a>
+      <a class="card" href="tools/word-counter.html" data-id="word-counter" data-name="Contador de palabras" data-tags="writing words characters">
+        <button class="icon-btn" type="button" data-fav="word-counter" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Texto</span>
+        <h2>Contador de palabras</h2>
+        <p>Cuenta palabras, caracteres, frases y tiempo de lectura.</p>
+      </a>
+      <a class="card" href="tools/case-converter.html" data-id="case-converter" data-name="Mayusculas / minusculas" data-tags="uppercase lowercase title">
+        <button class="icon-btn" type="button" data-fav="case-converter" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Texto</span>
+        <h2>Mayusculas / minusculas</h2>
+        <p>Pasa el texto a MAYUSCULAS, minusculas o titulo.</p>
+      </a>
+      <a class="card" href="tools/diff-checker.html" data-id="diff-checker" data-name="Comparador de texto" data-tags="compare text difference">
+        <button class="icon-btn" type="button" data-fav="diff-checker" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Texto</span>
+        <h2>Comparador de texto</h2>
+        <p>Compara dos textos y marca las lineas distintas.</p>
+      </a>
+      <a class="card" href="tools/password-generator.html" data-id="password-generator" data-name="Generador de contrasenas" data-tags="security random password">
+        <button class="icon-btn" type="button" data-fav="password-generator" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Seguridad</span>
+        <h2>Generador de contrasenas</h2>
+        <p>Crea contrasenas aleatorias y fuertes.</p>
+      </a>
+      <a class="card" href="tools/qr-generator.html" data-id="qr-generator" data-name="Generador QR" data-tags="qr url">
+        <button class="icon-btn" type="button" data-fav="qr-generator" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Utilidad</span>
+        <h2>Generador QR</h2>
+        <p>Convierte URL o texto en un codigo QR.</p>
+      </a>
+      <a class="card" href="tools/age-calculator.html" data-id="age-calculator" data-name="Calculadora de edad" data-tags="birthday date">
+        <button class="icon-btn" type="button" data-fav="age-calculator" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Utilidad</span>
+        <h2>Calculadora de edad</h2>
+        <p>Edad exacta en anos, meses y dias.</p>
+      </a>
+      <a class="card" href="tools/binary-converter.html" data-id="binary-converter" data-name="Convertidor binario" data-tags="binary text convert">
+        <button class="icon-btn" type="button" data-fav="binary-converter" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Conversion</span>
+        <h2>Convertidor binario</h2>
+        <p>Texto a binario y binario a texto.</p>
+      </a>
+      <a class="card" href="tools/json-formatter.html" data-id="json-formatter" data-name="Formateador JSON" data-tags="json pretty validate">
+        <button class="icon-btn" type="button" data-fav="json-formatter" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Dev</span>
+        <h2>Formateador JSON</h2>
+        <p>Indenta, minifica y valida JSON en el navegador.</p>
+      </a>
+      <a class="card" href="tools/lorem-ipsum.html" data-id="lorem-ipsum" data-name="Generador Lorem Ipsum" data-tags="placeholder dummy text">
+        <button class="icon-btn" type="button" data-fav="lorem-ipsum" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Texto</span>
+        <h2>Generador Lorem Ipsum</h2>
+        <p>Parrafos de relleno para maquetas.</p>
+      </a>
+      <a class="card" href="tools/url-encoder.html" data-id="url-encoder" data-name="Codificador URL" data-tags="url encode decode">
+        <button class="icon-btn" type="button" data-fav="url-encoder" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Dev</span>
+        <h2>Codificador URL</h2>
+        <p>Codifica o decodifica cadenas de consulta.</p>
+      </a>
+      <a class="card" href="tools/image-compressor.html" data-id="image-compressor" data-name="Compresor de imagenes" data-tags="jpg png webp compress">
+        <button class="icon-btn" type="button" data-fav="image-compressor" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Imagenes</span>
+        <h2>Compresor de imagenes</h2>
+        <p>Reduce JPG, PNG y WebP en el navegador.</p>
+      </a>
+      <a class="card" href="tools/unit-converter.html" data-id="unit-converter" data-name="Convertidor de unidades" data-tags="kg lb km miles celsius">
+        <button class="icon-btn" type="button" data-fav="unit-converter" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Conversion</span>
+        <h2>Convertidor de unidades</h2>
+        <p>Longitud, peso y temperatura.</p>
+      </a>
+      <a class="card" href="tools/color-picker.html" data-id="color-picker" data-name="Selector de color" data-tags="hex rgb css">
+        <button class="icon-btn" type="button" data-fav="color-picker" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Diseno</span>
+        <h2>Selector de color</h2>
+        <p>Valores HEX y RGB y snippet CSS.</p>
+      </a>
+      <a class="card" href="tools/hash-generator.html" data-id="hash-generator" data-name="Generador de hash" data-tags="sha256 hash crypto">
+        <button class="icon-btn" type="button" data-fav="hash-generator" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Seguridad</span>
+        <h2>Generador de hash</h2>
+        <p>Hashes SHA-256 con Web Crypto.</p>
+      </a>
+      <a class="card" href="tools/timestamp-converter.html" data-id="timestamp-converter" data-name="Conversor timestamp" data-tags="epoch unix date">
+        <button class="icon-btn" type="button" data-fav="timestamp-converter" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Dev</span>
+        <h2>Conversor timestamp</h2>
+        <p>Segundos epoch a fecha y al reves.</p>
+      </a>
+      <a class="card" href="tools/slugify.html" data-id="slugify" data-name="Generador de slug" data-tags="seo slug url">
+        <button class="icon-btn" type="button" data-fav="slugify" aria-pressed="false" aria-label="Favorito">★</button>
+        <span class="chip">Texto</span>
+        <h2>Generador de slug</h2>
+        <p>Titulos a slugs de URL limpios.</p>
+      </a>
+    </section>
+    <section id="categories" class="container cat-jump-wrap">
+      <h2 class="section-title">Todas las herramientas por categoria</h2>
+      <p class="lede">Cada utilidad de QuickTools, agrupada en texto, imagenes, desarrollo, calculadoras, archivos, creativo, diario, audio o seguridad.</p>
+      <div id="cat-jump" class="cat-jump"></div>
+    </section>
+    <div id="new-tools"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 QuickTools. Procesamiento solo en el navegador.</p>
+      <p>
+        <a href="privacy.html">Privacidad</a> ·
+        <a href="terms.html">Terminos</a> ·
+        <a href="contact.html">Help me grow</a> ·
+        <a href="../sitemap.html">Mapa del sitio</a>
+      </p>
+    </div>
+  </footer>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../js/i18n.js?v=13"></script>
+  <script src="../js/tools-catalog.js?v=13"></script>
+  <script src="../js/pipeline.js?v=13" defer></script>
+  <script src="../js/clipboard.js?v=13" defer></script>
+  <script src="../js/command-palette.js?v=13" defer></script>
+  <script src="../js/site.js?v=13" defer></script>
+  <script src="../js/platform.js?v=13" defer></script>
+  <script src="../js/dashboard.js?v=13" defer></script>
+  <script src="../js/ads.js?v=13" defer></script>
+</body>
+</html>

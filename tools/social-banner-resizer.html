@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social Media Banner Resizer — QuickTools</title>
+  <meta name="description" content="Crop and resize an image to Facebook, X and LinkedIn banner sizes. Runs in your browser. No signup.">
+  <link rel="canonical" href="https://quicktools.example/tools/social-banner-resizer.html">
+  <link rel="stylesheet" href="../css/style.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="social-banner-resizer.html" lang="en" selected>English</option>
+          <option value="../de/index.html" lang="de">Deutsch</option>
+          <option value="../fr/index.html" lang="fr">Français</option>
+          <option value="../es/index.html" lang="es">Español</option>
+          <option value="../ar/index.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout" data-everyday="social-banner-resizer">
+    <section class="panel" id="drop-panel">
+      <h1>Social Media Banner Resizer</h1>
+      <p class="lede">Cover-crop your photo to official Facebook, X and LinkedIn banner sizes. Drag an image here or pick a file.</p>
+      <label for="file">Image</label>
+      <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/gif,.jpg,.jpeg,.png,.webp,.gif">
+      <div class="mode-row">
+        <label><input type="radio" name="platform" value="facebook" checked> Facebook 820x312</label>
+        <label><input type="radio" name="platform" value="twitter"> X 1500x500</label>
+        <label><input type="radio" name="platform" value="linkedin"> LinkedIn 1584x396</label>
+      </div>
+      <label for="focusX">Horizontal focus <span id="focusXVal"></span></label>
+      <input id="focusX" type="range" min="0" max="100" value="50">
+      <label for="focusY">Vertical focus</label>
+      <input id="focusY" type="range" min="0" max="100" value="50">
+      <canvas id="preview" class="banner-preview" width="820" height="312" aria-label="Banner preview"></canvas>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="run" type="button">Download PNG</button>
+      </div>
+      <p id="status" class="status">Choose an image. Processing stays on this device.</p>
+    </section>
+    <aside class="panel">
+      <p>Facebook cover 820x312, X header 1500x500, LinkedIn 1584x396. The image is scaled to fill, then cropped — nothing is stretched. Use the sliders if a face sits off-center.</p>
+      <p>Need a smaller file after this? Send the result to Image Compressor.</p>
+    </aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../js/tools-catalog.js"></script>
+  <script src="../js/pipeline.js" defer></script>
+  <script src="../js/clipboard.js" defer></script>
+  <script src="../js/command-palette.js" defer></script>
+  <script src="../js/platform.js" defer></script>
+  <script src="../js/tool-ui.js" defer></script>
+  <script src="../js/tool-boot.js" defer></script>
+  <script src="../js/everyday-lib.js" defer></script>
+  <script src="../js/everyday-tools.js" defer></script>
+  <script src="../js/ads.js" defer></script>
+</body>
+</html>

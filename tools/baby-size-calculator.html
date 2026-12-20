@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baby Size Calculator — QuickTools</title>
+  <meta name="description" content="Estimate diaper and clothing size from age and weight. Runs in your browser. No signup.">
+  <link rel="canonical" href="https://quicktools.example/tools/baby-size-calculator.html">
+  <link rel="stylesheet" href="../css/style.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="baby-size-calculator.html" lang="en" selected>English</option>
+          <option value="../de/index.html" lang="de">Deutsch</option>
+          <option value="../fr/index.html" lang="fr">Français</option>
+          <option value="../es/index.html" lang="es">Español</option>
+          <option value="../ar/index.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout" data-everyday="baby-size-calculator">
+    <section class="panel">
+      <h1>Baby Size Calculator</h1>
+      <p class="lede">Estimate diaper and clothing size from age and weight using typical brand charts.</p>
+      <div class="field-row">
+        <div>
+          <label for="ageMo">Age (months)</label>
+          <input id="ageMo" type="number" min="0" max="60" step="0.5" value="3">
+        </div>
+        <div>
+          <label for="weight">Weight</label>
+          <input id="weight" type="number" min="0.5" step="0.1" value="6">
+        </div>
+      </div>
+      <div class="mode-row">
+        <label><input type="radio" name="wunit" id="wunit" value="kg" checked> Kilograms</label>
+        <label><input type="radio" name="wunit" value="lb"> Pounds</label>
+      </div>
+      <div class="size-callout">
+        <div class="stat"><strong id="diaperOut">—</strong><span>Diaper</span></div>
+        <div class="stat"><strong id="clothesOut">—</strong><span>Clothes</span></div>
+      </div>
+      <label for="out">Details</label>
+      <textarea id="out" readonly></textarea>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="run" type="button">Estimate size</button>
+      </div>
+      <p id="status" class="status">Not medical advice. Brands (Pampers, Huggies, Carter’s) differ.</p>
+    </section>
+    <aside class="panel">
+      <p>Diaper sizes follow common weight bands (Newborn through Size 6). Clothes use 0-3 / 3-6 / 12-18 month and 2T-4T ranges. If age and weight disagree, both nearby sizes are listed.</p>
+    </aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../js/tools-catalog.js"></script>
+  <script src="../js/pipeline.js" defer></script>
+  <script src="../js/clipboard.js" defer></script>
+  <script src="../js/command-palette.js" defer></script>
+  <script src="../js/platform.js" defer></script>
+  <script src="../js/tool-boot.js" defer></script>
+  <script src="../js/everyday-lib.js" defer></script>
+  <script src="../js/everyday-tools.js" defer></script>
+  <script src="../js/ads.js" defer></script>
+</body>
+</html>

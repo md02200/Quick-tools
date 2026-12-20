@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Word Counter Online — Count Words, Characters & Reading Time</title>
+  <meta name="description" content="Free online word counter. Instantly count words, characters, sentences, paragraphs and estimated reading time. No signup. Works offline in your browser.">
+  <link rel="canonical" href="https://quicktools.example/ar/tools/word-counter.html">
+  <meta name="robots" content="index,follow">
+  <meta name="keywords" content="word counter, character counter, online word count, reading time calculator">
+  <meta property="og:title" content="Free Word Counter Online — Count Words & Characters">
+  <meta property="og:description" content="Paste text and get live word, character, sentence and reading-time stats. 100% browser-based.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://quicktools.example/tools/word-counter.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/tools/word-counter.html">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/word-counter.html">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/word-counter.html">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/word-counter.html">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/word-counter.html">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/word-counter.html">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Word Counter",
+    "url": "https://quicktools.example/tools/word-counter.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "browserRequirements": "Requires JavaScript",
+    "description": "Count words, characters, sentences, paragraphs and reading time in real time."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does this word counter store my text?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Counting runs entirely in your browser. Text is never uploaded to a server."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is reading time calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Reading time uses an average of 200 words per minute, which is a common adult silent-reading baseline."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../../tools/word-counter.html" lang="en">English</option>
+          <option value="../../de/tools/word-counter.html" lang="de">Deutsch</option>
+          <option value="../../fr/tools/word-counter.html" lang="fr">Français</option>
+          <option value="../../es/tools/word-counter.html" lang="es">Español</option>
+          <option value="word-counter.html" lang="ar" selected>العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="container tool-layout">
+    <section class="panel">
+      <h1>Word Counter</h1>
+      <p class="lede">Paste or type text to get live word, character, sentence and paragraph counts. Processing stays on this device.</p>
+      <label for="text">Your text</label>
+      <textarea id="text" placeholder="Start typing or paste your essay, caption, or article..."></textarea>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="copy" type="button">Copy text</button>
+        <button class="btn btn-ghost" id="clear" type="button">Clear</button>
+      </div>
+    </section>
+    <aside>
+      <div class="panel">
+        <h2 style="margin-bottom:12px;font-size:1.05rem;">Live stats</h2>
+        <div class="stats">
+          <div class="stat"><strong id="words">0</strong><span>Words</span></div>
+          <div class="stat"><strong id="chars">0</strong><span>Characters</span></div>
+          <div class="stat"><strong id="charsNo">0</strong><span>Chars (no spaces)</span></div>
+          <div class="stat"><strong id="sentences">0</strong><span>Sentences</span></div>
+          <div class="stat"><strong id="paragraphs">0</strong><span>Paragraphs</span></div>
+          <div class="stat"><strong id="reading">0 min</strong><span>Reading time</span></div>
+        </div>
+      </div>
+      <div class="panel faq" style="margin-top:16px;">
+        <h2 style="font-size:1.05rem;margin-bottom:8px;">FAQ</h2>
+        <details open>
+          <summary>Is my text uploaded?</summary>
+          <p>No. The counter runs in JavaScript on your device.</p>
+        </details>
+        <details>
+          <summary>What counts as a word?</summary>
+          <p>Any sequence of characters separated by whitespace.</p>
+        </details>
+        <details>
+          <summary>Can I use this for SEO meta descriptions?</summary>
+          <p>Yes. Aim for 140–160 characters for meta descriptions and under 60 for titles.</p>
+        </details>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 QuickTools.</p>
+      <p><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+    </div>
+  </footer>
+  <script>
+    window.ADMAVEN_POPUNDER_SRC = "";
+  </script>
+  <script src="../../js/site.js" defer></script>
+  <script src="../../js/platform.js" defer></script>
+  <script src="../../js/ads.js" defer></script>
+  <script src="../../js/word-counter.js" defer></script>
+</body>
+</html>

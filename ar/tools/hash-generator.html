@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHA-256 Hash Generator — Hash Text in Browser</title>
+  <link rel="canonical" href="https://quicktools.example/ar/tools/hash-generator.html">
+  <meta name="description" content="Generate SHA-256 hashes of any text using the Web Crypto API. Nothing is sent to a server.">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/tools/hash-generator.html">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/hash-generator.html">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/hash-generator.html">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/hash-generator.html">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/hash-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/hash-generator.html">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../../tools/hash-generator.html" lang="en">English</option>
+          <option value="../../de/tools/hash-generator.html" lang="de">Deutsch</option>
+          <option value="../../fr/tools/hash-generator.html" lang="fr">Français</option>
+          <option value="../../es/tools/hash-generator.html" lang="es">Español</option>
+          <option value="hash-generator.html" lang="ar" selected>العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout" data-tool="hash">
+    <section class="panel">
+      <h1>Hash Generator</h1>
+      <p class="lede">Create a SHA-256 hash of any text. The hash is generated on your device.</p>
+      <textarea id="in"></textarea>
+      <button class="btn btn-primary" id="run" type="button">Hash</button>
+      <textarea id="out" readonly></textarea>
+    </section>
+    <aside class="panel"><p>A hash cannot be reversed into the original text. Do not use this to store passwords.</p></aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../../js/platform.js" defer></script>
+  <script src="../../js/ads.js" defer></script>
+  <script src="../../js/tool-stub.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSON to CSV / Excel Converter — Download Instantly</title>
+  <meta name="description" content="Convert JSON arrays to CSV or Excel in your browser. Flatten nested objects and download a file with one click. No server.">
+  <link rel="canonical" href="https://quicktools.example/de/tools/json-to-csv.html">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/tools/json-to-csv.html">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/json-to-csv.html">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/json-to-csv.html">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/json-to-csv.html">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/json-to-csv.html">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/json-to-csv.html">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON to CSV Converter","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../../tools/json-to-csv.html" lang="en">English</option>
+          <option value="json-to-csv.html" lang="de" selected>Deutsch</option>
+          <option value="../../fr/tools/json-to-csv.html" lang="fr">Français</option>
+          <option value="../../es/tools/json-to-csv.html" lang="es">Español</option>
+          <option value="../../ar/tools/json-to-csv.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout">
+    <section class="panel">
+      <h1>JSON to CSV / Excel</h1>
+      <p class="lede">Paste a JSON array or object. Nested keys become dotted columns. Download CSV or Excel after convert.</p>
+      <label for="in">JSON</label>
+      <textarea id="in" placeholder='[{"name":"Ada","role":"Engineer"}]'></textarea>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="convert" type="button">Convert</button>
+        <button class="btn btn-ghost" id="csv" type="button" disabled>Download CSV</button>
+        <button class="btn btn-ghost" id="xls" type="button" disabled>Download Excel</button>
+      </div>
+      <p id="status" class="status">Paste JSON, then click Convert.</p>
+    </section>
+    <aside class="panel">
+      <label for="out">CSV preview</label>
+      <textarea id="out" readonly></textarea>
+    </aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../../js/platform.js" defer></script>
+  <script src="../../js/ads.js" defer></script>
+  <script src="../../js/json-csv.js" defer></script>
+</body>
+</html>

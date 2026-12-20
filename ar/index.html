@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickTools — أدوات مجانية لملفات PDF والنص والصور</title>
+  <meta name="description" content="أدوات مجانية داخل المتصفح: دمج PDF، تحويل JSON إلى CSV، SVG إلى PNG، وعدّ الكلمات. بلا حساب وبلا رفع إلى خادم.">
+  <link rel="canonical" href="https://quicktools.example/ar/">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/">
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <span class="logo-mark">Q</span>
+        <span class="logo-text">QuickTools</span>
+      </div>
+      <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="nav">القائمة</button>
+      <nav id="nav" class="nav" data-nav>
+        <a href="index.html" aria-current="page">الرئيسية</a>
+        <a href="tools/pdf-merge.html">PDF</a>
+        <a href="privacy.html">الخصوصية</a>
+        <a href="contact.html">Help me grow</a>
+      </nav>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../index.html" lang="en">English</option>
+          <option value="../de/index.html" lang="de">Deutsch</option>
+          <option value="../fr/index.html" lang="fr">Français</option>
+          <option value="../es/index.html" lang="es">Español</option>
+          <option value="index.html" lang="ar" selected>العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الداكن">◐</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container">
+      <h1>أدوات مجانية تبقى داخل متصفحك.</h1>
+      <p>ادمج ملفات PDF، حوّل JSON إلى CSV، صدّر SVG وعدّ الكلمات — دون إرسال الملفات إلى خادم.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tools/pdf-merge.html">دمج PDF</a>
+        <a class="btn btn-ghost" href="#categories">كل الأدوات</a>
+        <button class="btn btn-ghost" type="button" data-palette-open>بحث (Ctrl+Q)</button>
+      </div>
+    </section>
+    <section class="container search-wrap">
+      <label for="tool-search">ابحث عن أداة</label>
+      <input id="tool-search" type="search" placeholder="ابحث باسم الأداة..." autocomplete="off">
+    </section>
+    <section id="favorites-wrap" class="container" hidden>
+      <h2 class="section-title">أدواتي المفضلة</h2>
+      <div id="favorites-grid" class="grid"></div>
+    </section>
+    <section id="search-empty" class="search-empty" hidden role="status" aria-live="polite">
+      <p class="search-empty-title">لا يوجد اسم أداة يطابق “<span data-search-empty-q></span>”.</p>
+      <p class="search-empty-hint">جرّب اسماً أقصر مثل PDF أو عداد الكلمات.</p>
+    </section>
+    <section id="tools" class="container grid">
+      <a class="card" href="tools/pdf-merge.html" data-id="pdf-merge" data-name="دمج PDF" data-tags="pdf join combine">
+        <button class="icon-btn" type="button" data-fav="pdf-merge" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">PDF</span>
+        <h2>دمج PDF</h2>
+        <p>ادمج عدة ملفات PDF في ملف واحد داخل المتصفح.</p>
+      </a>
+      <a class="card" href="tools/pdf-split.html" data-id="pdf-split" data-name="تقسيم PDF" data-tags="pdf extract pages">
+        <button class="icon-btn" type="button" data-fav="pdf-split" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">PDF</span>
+        <h2>تقسيم PDF</h2>
+        <p>استخرج نطاقا من الصفحات من ملف PDF محليا.</p>
+      </a>
+      <a class="card" href="tools/pdf-to-word.html" data-id="pdf-to-word" data-name="PDF إلى Word" data-tags="pdf docx extract">
+        <button class="icon-btn" type="button" data-fav="pdf-to-word" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">PDF</span>
+        <h2>PDF إلى Word</h2>
+        <p>استخرج النص من PDF إلى مستند قابل للتحرير.</p>
+      </a>
+      <a class="card" href="tools/image-to-pdf.html" data-id="image-to-pdf" data-name="صورة إلى PDF" data-tags="jpg png pdf">
+        <button class="icon-btn" type="button" data-fav="image-to-pdf" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">PDF</span>
+        <h2>صورة إلى PDF</h2>
+        <p>اجمع الصور في ملف PDF واحد دون خادم.</p>
+      </a>
+      <a class="card" href="tools/svg-to-png.html" data-id="svg-to-png" data-name="SVG إلى PNG / WebP" data-tags="svg png webp canvas vector">
+        <button class="icon-btn" type="button" data-fav="svg-to-png" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">صور</span>
+        <h2>SVG إلى PNG / WebP</h2>
+        <p>اعرض المتجه عبر Canvas ثم نزّل PNG أو WebP.</p>
+      </a>
+      <a class="card" href="tools/json-to-csv.html" data-id="json-to-csv" data-name="JSON إلى CSV / Excel" data-tags="json csv excel spreadsheet">
+        <button class="icon-btn" type="button" data-fav="json-to-csv" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">مطورون</span>
+        <h2>JSON إلى CSV / Excel</h2>
+        <p>سطح بيانات JSON ونزّل جدولا فورا.</p>
+      </a>
+      <a class="card" href="tools/glassmorphism-generator.html" data-id="glassmorphism-generator" data-name="مولد الزجاج الضبابي" data-tags="css glass blur opacity design">
+        <button class="icon-btn" type="button" data-fav="glassmorphism-generator" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">تصميم</span>
+        <h2>مولد الزجاج الضبابي</h2>
+        <p>اضبط الضبابية والشفافية ثم انسخ CSS.</p>
+      </a>
+      <a class="card" href="tools/word-counter.html" data-id="word-counter" data-name="عداد الكلمات" data-tags="writing words characters">
+        <button class="icon-btn" type="button" data-fav="word-counter" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">كتابة</span>
+        <h2>عداد الكلمات</h2>
+        <p>احسب الكلمات والأحرف والجمل ووقت القراءة فورا.</p>
+      </a>
+      <a class="card" href="tools/case-converter.html" data-id="case-converter" data-name="تحويل حالة الأحرف" data-tags="uppercase lowercase title">
+        <button class="icon-btn" type="button" data-fav="case-converter" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">كتابة</span>
+        <h2>تحويل حالة الأحرف</h2>
+        <p>حوّل النص إلى أحرف كبيرة أو صغيرة أو عنوان.</p>
+      </a>
+      <a class="card" href="tools/diff-checker.html" data-id="diff-checker" data-name="مقارنة النصوص" data-tags="compare text difference">
+        <button class="icon-btn" type="button" data-fav="diff-checker" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">كتابة</span>
+        <h2>مقارنة النصوص</h2>
+        <p>قارن نصين وأبرز الأسطر المضافة أو المحذوفة.</p>
+      </a>
+      <a class="card" href="tools/password-generator.html" data-id="password-generator" data-name="مولد كلمات المرور" data-tags="security random password">
+        <button class="icon-btn" type="button" data-fav="password-generator" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">أمان</span>
+        <h2>مولد كلمات المرور</h2>
+        <p>أنشئ كلمات مرور عشوائية قوية مع التحكم بالطول.</p>
+      </a>
+      <a class="card" href="tools/qr-generator.html" data-id="qr-generator" data-name="مولد رمز QR" data-tags="qr url">
+        <button class="icon-btn" type="button" data-fav="qr-generator" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">أدوات</span>
+        <h2>مولد رمز QR</h2>
+        <p>حوّل الرابط أو النص إلى رمز QR قابل للتنزيل.</p>
+      </a>
+      <a class="card" href="tools/age-calculator.html" data-id="age-calculator" data-name="حاسبة العمر" data-tags="birthday date">
+        <button class="icon-btn" type="button" data-fav="age-calculator" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">أدوات</span>
+        <h2>حاسبة العمر</h2>
+        <p>احسب العمر بالسنوات والأشهر والأيام من تاريخ الميلاد.</p>
+      </a>
+      <a class="card" href="tools/binary-converter.html" data-id="binary-converter" data-name="محول ثنائي" data-tags="binary text convert">
+        <button class="icon-btn" type="button" data-fav="binary-converter" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">تحويل</span>
+        <h2>محول ثنائي</h2>
+        <p>حوّل النص إلى ثنائي والثنائي إلى نص مقروء.</p>
+      </a>
+      <a class="card" href="tools/json-formatter.html" data-id="json-formatter" data-name="منسق JSON" data-tags="json pretty validate">
+        <button class="icon-btn" type="button" data-fav="json-formatter" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">مطورون</span>
+        <h2>منسق JSON</h2>
+        <p>رتّب JSON أو صغّره وتحقق منه داخل المتصفح.</p>
+      </a>
+      <a class="card" href="tools/lorem-ipsum.html" data-id="lorem-ipsum" data-name="مولد لوريم إيبسوم" data-tags="placeholder dummy text">
+        <button class="icon-btn" type="button" data-fav="lorem-ipsum" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">كتابة</span>
+        <h2>مولد لوريم إيبسوم</h2>
+        <p>أنشئ فقرات تجريبية للتصاميم والنماذج.</p>
+      </a>
+      <a class="card" href="tools/url-encoder.html" data-id="url-encoder" data-name="مشفّر الروابط" data-tags="url encode decode">
+        <button class="icon-btn" type="button" data-fav="url-encoder" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">مطورون</span>
+        <h2>مشفّر الروابط</h2>
+        <p>شفّر أو فك تشفير سلاسل الاستعلام بأمان.</p>
+      </a>
+      <a class="card" href="tools/image-compressor.html" data-id="image-compressor" data-name="ضاغط الصور" data-tags="jpg png webp compress">
+        <button class="icon-btn" type="button" data-fav="image-compressor" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">صور</span>
+        <h2>ضاغط الصور</h2>
+        <p>صغّر حجم JPG و PNG و WebP داخل المتصفح.</p>
+      </a>
+      <a class="card" href="tools/unit-converter.html" data-id="unit-converter" data-name="محول الوحدات" data-tags="kg lb km miles celsius">
+        <button class="icon-btn" type="button" data-fav="unit-converter" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">تحويل</span>
+        <h2>محول الوحدات</h2>
+        <p>حوّل الطول والوزن ودرجة الحرارة في خطوة واحدة.</p>
+      </a>
+      <a class="card" href="tools/color-picker.html" data-id="color-picker" data-name="منتقي الألوان" data-tags="hex rgb css">
+        <button class="icon-btn" type="button" data-fav="color-picker" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">تصميم</span>
+        <h2>منتقي الألوان</h2>
+        <p>اختر قيم HEX و RGB ثم انسخ مقطع CSS.</p>
+      </a>
+      <a class="card" href="tools/hash-generator.html" data-id="hash-generator" data-name="مولد التجزئة" data-tags="sha256 hash crypto">
+        <button class="icon-btn" type="button" data-fav="hash-generator" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">أمان</span>
+        <h2>مولد التجزئة</h2>
+        <p>أنشئ تجزئة SHA-256 للنص عبر Web Crypto.</p>
+      </a>
+      <a class="card" href="tools/timestamp-converter.html" data-id="timestamp-converter" data-name="محول الطابع الزمني" data-tags="epoch unix date">
+        <button class="icon-btn" type="button" data-fav="timestamp-converter" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">مطورون</span>
+        <h2>محول الطابع الزمني</h2>
+        <p>حوّل ثواني يونكس إلى تاريخ والعكس.</p>
+      </a>
+      <a class="card" href="tools/slugify.html" data-id="slugify" data-name="مولد الرابط المختصر" data-tags="seo slug url">
+        <button class="icon-btn" type="button" data-fav="slugify" aria-pressed="false" aria-label="مفضلة">★</button>
+        <span class="chip">كتابة</span>
+        <h2>مولد الرابط المختصر</h2>
+        <p>حوّل العناوين إلى روابط نظيفة لمحركات البحث.</p>
+      </a>
+    </section>
+    <section id="categories" class="container cat-jump-wrap">
+      <h2 class="section-title">كل الأدوات حسب الفئة</h2>
+      <p class="lede">كل أدوات QuickTools مجمّعة حسب النص والصور والمطوّر والحاسبات والملفات والإبداع واليوميات والصوت والأمان.</p>
+      <div id="cat-jump" class="cat-jump"></div>
+    </section>
+    <div id="new-tools"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 QuickTools. المعالجة داخل المتصفح فقط.</p>
+      <p>
+        <a href="privacy.html">الخصوصية</a> ·
+        <a href="terms.html">الشروط</a> ·
+        <a href="contact.html">Help me grow</a> ·
+        <a href="../sitemap.html">خريطة الموقع</a>
+      </p>
+    </div>
+  </footer>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../js/i18n.js?v=13"></script>
+  <script src="../js/tools-catalog.js?v=13"></script>
+  <script src="../js/pipeline.js?v=13" defer></script>
+  <script src="../js/clipboard.js?v=13" defer></script>
+  <script src="../js/command-palette.js?v=13" defer></script>
+  <script src="../js/site.js?v=13" defer></script>
+  <script src="../js/platform.js?v=13" defer></script>
+  <script src="../js/dashboard.js?v=13" defer></script>
+  <script src="../js/ads.js?v=13" defer></script>
+</body>
+</html>

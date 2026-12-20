@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Percentage Calculator — QuickTools</title>
+  <meta name="description" content="Percent of, increase, decrease and change. Runs in your browser. No signup.">
+  <link rel="canonical" href="https://quicktools.example/tools/percentage-calculator.html">
+  <link rel="stylesheet" href="../css/style.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="percentage-calculator.html" lang="en" selected>English</option>
+          <option value="../de/index.html" lang="de">Deutsch</option>
+          <option value="../fr/index.html" lang="fr">Français</option>
+          <option value="../es/index.html" lang="es">Español</option>
+          <option value="../ar/index.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout" data-placeholder="percentage-calculator">
+    <section class="panel">
+      <h1>Percentage Calculator</h1>
+      <p class="lede">Percent of, increase, decrease and change.</p>
+            <label for="in">Values</label>
+      <textarea id="in" placeholder="Enter values"></textarea>
+      <label for="out">Result</label>
+      <textarea id="out" readonly></textarea>
+      <div class="toolbar" data-chain-host>
+                <button class="btn btn-ghost" type="button" data-paste-to="in">Paste from Clipboard</button>
+        <button class="btn btn-primary" id="run" type="button">Calculate</button>
+        <button class="btn btn-ghost" type="button" data-copy-from="out">Copy to Clipboard</button>
+      </div>
+      <p id="status" class="status">Runs in your browser. No files are uploaded to a server.</p>
+    </section>
+    <aside class="panel">
+      <p>This page is wired into search, clipboard and tool chaining. Processing logic will be added next, still 100% client-side and free.</p>
+    </aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="../js/tools-catalog.js" defer></script>
+  <script src="../js/pipeline.js" defer></script>
+  <script src="../js/clipboard.js" defer></script>
+  <script src="../js/command-palette.js" defer></script>
+  <script src="../js/platform.js" defer></script>
+  <script src="../js/placeholder-page.js" defer></script>
+  <script src="../js/ads.js" defer></script>
+</body>
+</html>

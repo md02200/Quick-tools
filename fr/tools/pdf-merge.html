@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merge PDF Online — Combine PDF Files in Browser</title>
+  <link rel="canonical" href="https://quicktools.example/fr/tools/pdf-merge.html">
+  <meta name="description" content="Merge multiple PDF files into one document locally. No account and no server upload in the production client-side build.">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/tools/pdf-merge.html">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/pdf-merge.html">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/pdf-merge.html">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/pdf-merge.html">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/pdf-merge.html">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/pdf-merge.html">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../../tools/pdf-merge.html" lang="en">English</option>
+          <option value="../../de/tools/pdf-merge.html" lang="de">Deutsch</option>
+          <option value="pdf-merge.html" lang="fr" selected>Français</option>
+          <option value="../../es/tools/pdf-merge.html" lang="es">Español</option>
+          <option value="../../ar/tools/pdf-merge.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout">
+    <section class="panel" id="drop-panel">
+      <h1>Merge PDF</h1>
+      <p class="lede">Select PDF files in the order you want them joined.</p>
+      <label for="file">PDF files</label>
+      <input id="file" type="file" accept="application/pdf,.pdf" multiple>
+      <div id="file-list" class="file-list"></div>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="run" type="button" disabled>Merge and download</button>
+      </div>
+    </section>
+    <aside class="panel">
+      <p>Files are processed in your browser. Nothing is uploaded to a server.</p>
+      <p id="status" class="status">Add at least two PDF files.</p>
+    </aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="../../js/platform.js" defer></script>
+  <script src="../../js/ads.js" defer></script>
+  <script src="../../js/tool-ui.js" defer></script>
+  <script src="../../js/pdf-merge.js" defer></script>
+</body>
+</html>

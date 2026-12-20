@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image to PDF — Convert JPG/PNG to PDF Online</title>
+  <link rel="canonical" href="https://quicktools.example/de/tools/image-to-pdf.html">
+  <meta name="description" content="Convert images to a PDF in your browser. Combine JPG and PNG files locally with no upload.">
+  <link rel="alternate" hreflang="en" href="https://quicktools.example/tools/image-to-pdf.html">
+  <link rel="alternate" hreflang="de" href="https://quicktools.example/de/tools/image-to-pdf.html">
+  <link rel="alternate" hreflang="fr" href="https://quicktools.example/fr/tools/image-to-pdf.html">
+  <link rel="alternate" hreflang="es" href="https://quicktools.example/es/tools/image-to-pdf.html">
+  <link rel="alternate" hreflang="ar" href="https://quicktools.example/ar/tools/image-to-pdf.html">
+  <link rel="alternate" hreflang="x-default" href="https://quicktools.example/tools/image-to-pdf.html">
+  <link rel="stylesheet" href="../../css/style.css?v=8">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand" style="display:grid;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;gap:10px;width:max-content">
+        <a class="back-home" href="../index.html" aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <span class="logo-mark">Q</span>
+        <a class="logo-text" href="../index.html">QuickTools</a>
+      </div>
+      <div class="header-actions">
+        <label class="visually-hidden" for="lang-switch">Language</label>
+        <select id="lang-switch" class="lang-switch" data-lang-switch aria-label="Language">
+          <option value="../../tools/image-to-pdf.html" lang="en">English</option>
+          <option value="image-to-pdf.html" lang="de" selected>Deutsch</option>
+          <option value="../../fr/tools/image-to-pdf.html" lang="fr">Français</option>
+          <option value="../../es/tools/image-to-pdf.html" lang="es">Español</option>
+          <option value="../../ar/tools/image-to-pdf.html" lang="ar">العربية</option>
+        </select>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+  </header>
+  <main class="container tool-layout">
+    <section class="panel" id="drop-panel">
+      <h1>Image to PDF</h1>
+      <p class="lede">Select JPG, PNG, WebP or GIF images to combine them into one PDF.</p>
+      <label for="file">Images</label>
+      <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/gif,.jpg,.jpeg,.png,.webp,.gif" multiple>
+      <div id="file-list" class="file-list"></div>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="run" type="button" disabled>Create PDF</button>
+      </div>
+    </section>
+    <aside class="panel">
+      <p>Images stay on your device while the PDF is created.</p>
+      <p id="status" class="status">Add at least one image.</p>
+    </aside>
+  </main>
+  <script>window.ADMAVEN_POPUNDER_SRC="";</script>
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="../../js/platform.js" defer></script>
+  <script src="../../js/ads.js" defer></script>
+  <script src="../../js/tool-ui.js" defer></script>
+  <script src="../../js/image-to-pdf.js" defer></script>
+</body>
+</html>
